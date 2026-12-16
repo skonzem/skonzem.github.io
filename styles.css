@@ -1,0 +1,103 @@
+body {
+  max-width: 46rem;
+  margin: 2.75rem auto;
+  padding: 0 1.25rem;
+  background: #fff;
+  color: #222;
+  font: 1rem/1.55 system-ui, sans-serif;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(1.85rem, 5vw, 2.25rem);
+  line-height: 1.2;
+  margin-bottom: 0.35rem;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.6rem;
+}
+
+h3 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.portrait {
+  width: 7rem;
+  max-width: 100%;
+  height: auto;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  margin-bottom: 0.65rem;
+}
+
+a {
+  color: #174a81;
+  text-underline-offset: 0.15em;
+}
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+section {
+  margin-top: 1.75rem;
+}
+
+.papers {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.papers li + li {
+  margin-top: 0.9rem;
+}
+
+details {
+  margin-top: 0.4rem;
+  padding: 0.45rem 0.75rem;
+  background: #f2f2f2;
+  border: 1px solid #dedede;
+  border-radius: 0.25rem;
+}
+
+summary {
+  width: fit-content;
+  color: #174a81;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+details p {
+  margin-top: 0.35rem;
+}
+
+.reference, footer {
+  color: #515151;
+  font-size: 0.9rem;
+}
+
+footer {
+  margin-top: 2rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid #d7d7d7;
+}
